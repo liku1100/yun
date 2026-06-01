@@ -1,0 +1,18 @@
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# Node projects, if a future page uses a build step
+node_modules/
+dist/
+build/
+.env
+.env.local
